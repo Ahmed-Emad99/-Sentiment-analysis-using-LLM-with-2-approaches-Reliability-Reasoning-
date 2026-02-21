@@ -1,0 +1,9 @@
+{
+  "readable": {
+    "sentiment": "Negative"
+  },
+  "reasoning": {
+    "sentiment": "Negative",
+    "explanation": "The text explicitly uses the word 'poor' to describe the experience, which is a strong negative indicator. This is further reinforced by the phrase 'needs major improvements,' implying dissatisfaction and a current unsatisfactory state."
+  }
+}
